@@ -38,8 +38,8 @@
   },
   "runtime": {
     "file": "tongue.glb",
-    "bytes": 1295752,
-    "sha256": "1e5770791e8111cf1a3c4cfe31b75d076de435a10376f64473026e98ccb5ce40"
+    "bytes": 275664,
+    "sha256": "19782340ba625a40382f6198a40f1608ebb2208f76fbfbe73dec0035f5bd41ba"
   },
   "structures": [
     {
